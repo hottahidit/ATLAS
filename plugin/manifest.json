@@ -1,0 +1,10 @@
+{
+  "id": "ATLAS",
+  "name": "A.T.L.A.S.",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "A.T.L.A.S. is an AI-powered tool, using local Ollama models, to help you summarise, enhance, or write notes. ",
+  "author": "Hidit Hotta",
+  "authorUrl": "https://github.com/hottahidit",
+  "isDesktopOnly": false
+}

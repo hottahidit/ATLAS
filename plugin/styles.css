@@ -1,0 +1,39 @@
+/* A.T.L.A.S. Plugin Styles */
+
+.modal-button-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.ai-result-container {
+    margin: 15px 0;
+}
+
+.ai-result-text {
+    font-family: var(--font-monospace);
+    font-size: var(--font-small);
+    background-color: var(--background-secondary);
+    color: var(--text-normal);
+}
+
+.ai-loading-container {
+    text-align: center;
+    padding: 20px;
+}
+
+.ai-loading-spinner {
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Settings page custom prompts */
+.setting-item-description {
+    color: var(--text-muted);
+    font-size: var(--font-smaller);
+}
